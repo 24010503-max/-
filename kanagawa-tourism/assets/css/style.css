@@ -1,0 +1,251 @@
+/* assets/css/styles.css */
+:root {
+  --bg: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --primary: #0ea5e9;   /* 海のイメージ */
+  --secondary: #10b981; /* 緑のイメージ */
+  --border: #e5e7eb;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans JP", sans-serif; }
+
+.container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.site-header { border-bottom: 1px solid var(--border); }
+.site-header .container { display: flex; align-items: center; gap: 1rem; }
+.site-logo { font-weight: 700; text-decoration: none; color: var(--text); }
+.site-nav ul { list-style: none; display: flex; gap: 1rem; margin: 0; padding: 0; }
+.site-nav a { text-decoration: none; color: var(--text); padding: .5rem .75rem; border-radius: .375rem; }
+.site-nav a.active, .site-nav a:hover { background: #f1f5f9; }
+
+/* ヘッダー */
+header h1 a {
+  text-decoration: none;
+  color: inherit;
+}
+header h1 a:hover {
+  opacity: 0.8;
+}
+header {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 1rem 0;
+}
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+nav a {
+  text-decoration: none;
+  color: #1f2937;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* フッター */
+footer {
+  text-align: center;
+  color: #6b7280;
+  border-top: 1px solid #e5e7eb;
+  margin-top: 2rem;
+  padding: 1rem 0;
+}
+
+:root {
+      --bg: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --primary: #0ea5e9;
+      --secondary: #10b981;
+      --border: #e5e7eb;
+    }
+    body { margin: 0; font-family: sans-serif; background: var(--bg); color: var(--text); }
+    .hero { margin: 2rem 0; }
+    .hero h1 { font-size: 2rem; margin-bottom: .5rem; }
+    .btn { display: inline-block; background: var(--primary); color: white; padding: .6rem .9rem; border-radius: .5rem; text-decoration: none; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin-top: 2rem; }
+    .card { border: 1px solid var(--border); padding: 1rem; border-radius: .5rem; background: #f9fafb; }
+    .btn-secondary { background: var(--secondary); }
+
+    /* スライドショー */
+    .slideshow { position: relative; max-width: 100%; height: 300px; overflow: hidden; margin-bottom: 1rem; }
+    .slides { position: relative; width: 100%; height: 100%; }
+    .slide {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+    .slide.active { opacity: 1; }
+    footer { text-align: center; color: var(--muted); border-top: 1px solid var(--border); margin-top: 2rem; padding: 1rem 0; }
+    /* ============================
+   スライドショー左右ボタン
+   ============================ */
+.slide-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.4);
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  font-size: 2rem;
+  cursor: pointer;
+  border-radius: 4px;
+  z-index: 10;
+}
+
+.slide-btn:hover {
+  background: rgba(0,0,0,0.6);
+}
+
+.slide-btn.prev {
+  left: 10px;
+}
+
+.slide-btn.next {
+  right: 10px;
+}
+
+/* スマホではボタンを少し小さく */
+@media (max-width: 768px) {
+  .slide-btn {
+    font-size: 1.5rem;
+    padding: 0.4rem 0.7rem;
+  }
+}
+
+
+.menu-toggle { display: none; padding: .5rem .75rem; }
+@media (max-width: 768px) {
+  .menu-toggle { display: inline-block; }
+  .site-nav { display: none; }
+  .site-nav.open { display: block; }
+  .site-nav ul { flex-direction: column; }
+}
+
+.site-footer { border-top: 1px solid var(--border); margin-top: 2rem; }
+.site-footer .container { padding: 1rem; text-align: center; color: var(--muted); }
+
+.hero { display: grid; grid-template-columns: 1.2fr .8fr; gap: 1rem; align-items: center; margin: 1rem 0; }
+@media (max-width: 768px) { .hero { grid-template-columns: 1fr; } }
+.hero-text h1 { margin: 0 0 .5rem; font-size: clamp(1.6rem, 2.5vw, 2.2rem); }
+.hero-image, .placeholder { background: #f8fafc; border: 1px dashed var(--border); min-height: 200px; display: grid; place-items: center; color: var(--muted); }
+
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1rem 0; }
+@media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+
+.card { border: 1px solid var(--border); border-radius: .5rem; padding: 1rem; background: #fff; }
+.card h2 { margin: 0 0 .5rem; }
+
+.btn { display: inline-block; background: var(--primary); color: white; text-decoration: none; padding: .6rem .9rem; border-radius: .5rem; }
+.btn:hover { filter: brightness(1.05); }
+.btn-secondary { background: var(--secondary); }
+
+.spot-list { display: grid; gap: 1rem; }
+.spot { display: grid; grid-template-columns: 240px 1fr; gap: 1rem; align-items: start; }
+@media (max-width: 768px) { .spot { grid-template-columns: 1fr; } }
+
+.subnav { margin-top: 1rem; }
+.info-box { border: 1px solid var(--border); padding: 1rem; border-radius: .5rem; background: #f9fafb; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+.contact-form { display: grid; gap: .75rem; max-width: 640px; }
+.contact-form input, .contact-form select, .contact-form textarea {
+  width: 100%; padding: .6rem .7rem; border: 1px solid var(--border); border-radius: .375rem; font-size: 1rem;
+}
+/* ============================
+   スマホ対応（幅768px以下）
+   ============================ */
+@media (max-width: 768px) {
+
+  /* コンテナの余白を調整 */
+  .container {
+    padding: 0.8rem;
+  }
+
+  /* ヘッダーのナビゲーションを縦並びに */
+  nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  /* スライドショーの高さをスマホ向けに調整 */
+  .slideshow {
+    height: 200px;
+  }
+
+  /* ヒーローセクションを1列に */
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  /* カードを1列に */
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* 観光スポットページのレイアウト調整 */
+  .spot {
+    grid-template-columns: 1fr;
+  }
+
+  /* 画像プレースホルダーの高さ調整 */
+  .placeholder {
+    min-height: 150px;
+  }
+}
+/* ============================
+   スマホ用文字サイズ調整
+   ============================ */
+@media (max-width: 768px) {
+
+  /* 全体の文字を少し小さく */
+  body {
+    font-size: 14px;
+  }
+
+  /* 見出しをスマホ向けに調整 */
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  p, li {
+    font-size: 0.95rem;
+  }
+
+  /* ボタンも少し小さく */
+  .btn, .btn-secondary {
+    padding: 0.5rem 0.8rem;
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<link rel="stylesheet" href="assets/css/style.css">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>お問い合わせ｜神奈川県観光案内</title>
+  <meta name="description" content="学習用のお問い合わせフォーム。">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="contact">
+    <header>
+    <div class="container">
+      <h1><a href="index.html">神奈川県観光案内サイト</a></h1>
+      <nav>
+        <ul>
+          <li><a href="about.html">神奈川県について</a></li>
+          <li><a href="spots.html">観光スポット一覧</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>お問い合わせ</h1>
+    <p>このフォームは学習用のため送信は保存されません。</p>
+
+    <form class="contact-form" action="#" method="post" aria-describedby="form-note">
+      <div id="form-note" class="sr-only">必須項目に入力してください。</div>
+
+      <label for="name">お名前 <span aria-hidden="true">※</span></label>
+      <input type="text" id="name" name="name" required placeholder="山田太郎">
+
+      <label for="email">メールアドレス <span aria-hidden="true">※</span></label>
+      <input type="email" id="email" name="email" required placeholder="example@example.com">
+
+      <label for="topic">お問い合わせ項目</label>
+      <select id="topic" name="topic">
+        <option value="general">一般的なご質問</option>
+        <option value="feedback">サイトのご意見</option>
+      </select>
+
+      <label for="message">内容 <span aria-hidden="true">※</span></label>
+      <textarea id="message" name="message" rows="6" required placeholder="ご用件を入力してください。"></textarea>
+
+      <button class="btn" type="submit">送信する</button>
+    </form>
+  </main>
+
+  <script src="assets/js/script.js" defer></script>
+  <footer>
+  <div class="container">
+    <small>&copy; 2025 Kanagawa Travel. 非公式の学習用サイトです。</small>
+  </div>
+</footer>
+
+</body>
+</html>
