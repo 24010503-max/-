@@ -11,18 +11,26 @@
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body data-page="spots">
-    <header>
-    <div class="container">
-      <h1><a href="index.html">神奈川県観光案内サイト</a></h1>
-      <nav>
-        <ul>
-          <li><a href="about.html">神奈川県について</a></li>
-          <li><a href="spots.html">観光スポット一覧</a></li>
-          <li><a href="contact.html">お問い合わせ</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+    <header class="site-header">
+  <div class="container">
+    <h1><a href="index.html" class="site-logo">神奈川県観光案内サイト</a></h1>
+    <nav class="site-nav" id="site-nav">
+      <ul>
+        <li><a href="about.html">神奈川県について</a></li>
+        <li class="has-submenu">
+          <a href="spots.html">観光スポット一覧</a>
+          <ul class="submenu">
+            <li><a href="yokohama.html">横浜</a></li>
+            <li><a href="kamakura.html">鎌倉</a></li>
+            <li><a href="hakone.html">箱根</a></li>
+            <li><a href="shonan.html">湘南</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
   <main class="container">
     <h1>観光スポット一覧</h1>
@@ -53,7 +61,7 @@
   <script src="assets/js/script.js" defer></script>
   <footer>
   <div class="container">
-    <small>&copy; 2025 Kanagawa Travel. 非公式の学習用サイトです。</small>
+    <small>&copy;神奈川観光サイトbyCopilot</small>
   </div>
 </footer>
 

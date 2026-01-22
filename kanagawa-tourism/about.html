@@ -11,28 +11,38 @@
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body data-page="about">
-    <header>
-    <div class="container">
-      <h1><a href="index.html">神奈川県観光案内サイト</a></h1>
-      <nav>
-        <ul>
-          <li><a href="about.html">神奈川県について</a></li>
-          <li><a href="spots.html">観光スポット一覧</a></li>
-          <li><a href="contact.html">お問い合わせ</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+    <header class="site-header">
+  <div class="container">
+    <h1><a href="index.html" class="site-logo">神奈川県観光案内サイト</a></h1>
+    <nav class="site-nav" id="site-nav">
+      <ul>
+        <li><a href="about.html">神奈川県について</a></li>
+        <li class="has-submenu">
+          <a href="spots.html">観光スポット一覧</a>
+          <ul class="submenu">
+            <li><a href="yokohama.html">横浜</a></li>
+            <li><a href="kamakura.html">鎌倉</a></li>
+            <li><a href="hakone.html">箱根</a></li>
+            <li><a href="shonan.html">湘南</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
   <main class="container">
     <h1>神奈川県について</h1>
     <section>
       <h2>地理</h2>
-      <p>首都圏に隣接し、海と山の両方の魅力を持つ地域です。横浜市・川崎市など都市部と、箱根や湘南などの自然・観光エリアが共存しています。</p>
+      <p>神奈川県は、東京のすぐ南に位置する、海・山・都市が調和した魅力あふれるエリアです。<br>
+県庁所在地の横浜を中心に、歴史ある鎌倉、温泉地として名高い箱根、海辺の雰囲気が心地よい湘南など、多彩な観光地が集まっています。</p>
     </section>
     <section>
       <h2>歴史</h2>
-      <p>鎌倉幕府に代表される中世史跡、横浜港の開港による近代化の歩みなど、時代を横断する見どころがあります。</p>
+      <p>12世紀末、源頼朝が鎌倉に幕府を開いたことで、神奈川県は日本で初めての武家政権の中心地となりました。<br>
+         鶴岡八幡宮や鎌倉大仏、禅寺の数々など、当時の面影を残す名所が今も多く残り、歴史散策の人気スポットとなっています。</p>
     </section>
     <section>
       <h2>アクセス</h2>
@@ -50,7 +60,7 @@
   <script src="assets/js/script.js" defer></script>
   <footer>
   <div class="container">
-    <small>&copy; 2025 Kanagawa Travel. 非公式の学習用サイトです。</small>
+    <small>&copy;神奈川観光サイトbyCopilot</small>
   </div>
 </footer>
 

@@ -10,41 +10,59 @@
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body data-page="yokohama">
-    <header>
-    <div class="container">
-      <h1><a href="index.html">神奈川県観光案内サイト</a></h1>
-      <nav>
-        <ul>
-          <li><a href="about.html">神奈川県について</a></li>
-          <li><a href="spots.html">観光スポット一覧</a></li>
-          <li><a href="contact.html">お問い合わせ</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+    <header class="site-header">
+  <div class="container">
+    <h1><a href="index.html" class="site-logo">神奈川県観光案内サイト</a></h1>
+    <nav class="site-nav" id="site-nav">
+      <ul>
+        <li><a href="about.html">神奈川県について</a></li>
+        <li class="has-submenu">
+          <a href="spots.html">観光スポット一覧</a>
+          <ul class="submenu">
+            <li><a href="yokohama.html">横浜</a></li>
+            <li><a href="kamakura.html">鎌倉</a></li>
+            <li><a href="hakone.html">箱根</a></li>
+            <li><a href="shonan.html">湘南</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
   <main class="container">
     <h1>湘南</h1>
     <section class="spot-list">
       <article class="spot">
-        <div class="spot-media placeholder"><span>画像プレースホルダー</span></div>
+        <div class="spot-media">
+         <img src="assets/images/enosimaeki.jpg" alt="江の島">
+        </div>
         <div class="spot-content">
-          <h2>みなとみらい</h2>
-          <p>近未来的な街並みと海辺の景観が魅力。ショッピングと夜景が人気です。</p>
+          <h2>江の島</h2>
+          <p>神奈川県藤沢市にある相模湾に浮かぶ陸繋島（りくけいとう）で、湘南を代表する有名な観光地・景勝地<br>
+          江島神社、岩屋（洞窟）、展望灯台（シーキャンドル）、江ノ島水族館などが名所<br>
+        水族館はクラゲの展示が綺麗でイルカのショーが見ごたえがある</p>
         </div>
       </article>
       <article class="spot">
-        <div class="spot-media placeholder"><span>画像プレースホルダー</span></div>
+        <div class="spot-media"> 
+         <img src="assets/images/huzisawaeki.jpg" alt="藤沢">
+         </div>
         <div class="spot-content">
-          <h2>横浜中華街</h2>
-          <p>グルメと食べ歩きの王道スポット。彩り豊かな街並みもフォトジェニック。</p>
+          <h2>藤沢</h2>
+          <p>「青春ブタ野郎シリーズ」の舞台の一つ<br>
+          江ノ電が近くにあり藤沢駅から鎌倉まで電車一本で移動できて便利</p>
         </div>
       </article>
       <article class="spot">
-        <div class="spot-media placeholder"><span>画像プレースホルダー</span></div>
-        <div class="spot-content">
-          <h2>赤レンガ倉庫</h2>
-          <p>歴史的建築を活用した商業施設。季節イベントも多数開催。</p>
+        <div class="spot-media"> 
+       <img src="assets/images/20240813_122313.jpg" alt="テラスモール">
+          </div>
+          <div class="spot-content">
+          <h2>テラスモール</h2>
+          <p>「青春ブタ野郎シリーズ」の舞台の一つの他に何もない<br>
+          近くに徳洲会病院が昔母の職場だったそのうち「青春ブタ野郎シリーズ」で映らないか気になっているよく行っていたTSUTAYAは映っていた</p>
         </div>
       </article>
     </section>
@@ -56,7 +74,7 @@
   <script src="assets/js/script.js" defer></script>
   <footer>
   <div class="container">
-    <small>&copy; 2025 Kanagawa Travel. 非公式の学習用サイトです。</small>
+    <small>&copy;神奈川観光サイトbyCopilot</small>
   </div>
 </footer>
 

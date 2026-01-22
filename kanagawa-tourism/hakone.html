@@ -10,41 +10,58 @@
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body data-page="yokohama">
-    <header>
-    <div class="container">
-      <h1><a href="index.html">神奈川県観光案内サイト</a></h1>
-      <nav>
-        <ul>
-          <li><a href="about.html">神奈川県について</a></li>
-          <li><a href="spots.html">観光スポット一覧</a></li>
-          <li><a href="contact.html">お問い合わせ</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+    <header class="site-header">
+  <div class="container">
+    <h1><a href="index.html" class="site-logo">神奈川県観光案内サイト</a></h1>
+    <nav class="site-nav" id="site-nav">
+      <ul>
+        <li><a href="about.html">神奈川県について</a></li>
+        <li class="has-submenu">
+          <a href="spots.html">観光スポット一覧</a>
+          <ul class="submenu">
+            <li><a href="yokohama.html">横浜</a></li>
+            <li><a href="kamakura.html">鎌倉</a></li>
+            <li><a href="hakone.html">箱根</a></li>
+            <li><a href="shonan.html">湘南</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
   <main class="container">
     <h1>箱根</h1>
     <section class="spot-list">
       <article class="spot">
-        <div class="spot-media placeholder"><span>画像プレースホルダー</span></div>
+        <div class="spot-media">
+         <img src="assets/images/oowakudani.jpg" alt="大涌谷">
+        </div>
         <div class="spot-content">
-          <h2>みなとみらい</h2>
-          <p>近未来的な街並みと海辺の景観が魅力。ショッピングと夜景が人気です。</p>
+          <h2>大涌谷</h2>
+          <p>箱根ロープウェイもしくは、車で行くことができる。名物の黒たまご（食べると7年寿命が延びるとされる）<br>
+            2001年公開「ゴジラモスラキングギドラ大怪獣総攻撃」のバラゴンが封印されており、封印解除後ゴジラと戦った舞台になっている</p>
         </div>
       </article>
       <article class="spot">
-        <div class="spot-media placeholder"><span>画像プレースホルダー</span></div>
+        <div class="spot-media"> 
+         <img src="assets/images/hakonekaizokusenn.jpg" alt="箱根海賊船">
+         </div>
         <div class="spot-content">
-          <h2>横浜中華街</h2>
-          <p>グルメと食べ歩きの王道スポット。彩り豊かな街並みもフォトジェニック。</p>
+          <h2>箱根海賊船</h2>
+          <p>神奈川県の芦ノ湖を「桃源台港」「箱根町港」「元箱根港」の3つの港を結んで運航している、海賊船をモチーフにした観光船<br>
+            豪華な装飾の船体（「クイーン芦ノ湖」「ロワイヤルⅡ」「ビクトリー」の3隻）</p>
         </div>
       </article>
       <article class="spot">
-        <div class="spot-media placeholder"><span>画像プレースホルダー</span></div>
-        <div class="spot-content">
-          <h2>赤レンガ倉庫</h2>
-          <p>歴史的建築を活用した商業施設。季節イベントも多数開催。</p>
+        <div class="spot-media"> 
+       <img src="assets/images/hakone.jpg" alt="箱根彫刻の森美術館">
+          </div>
+          <div class="spot-content">
+          <h2>箱根彫刻の森美術館</h2>
+          <p>箱根の豊かな自然の中で近現代の彫刻作品を鑑賞できる日本初の野外美術館（オープンエアーミュージアム）で、広大な庭園にロダン、ムーア、ミロなど世界的に有名な彫刻家の作品約120点が常設展示されています。<br>
+            散策しながらアートを楽しめるだけでなく、ピカソ館や子供が遊べる体験型アート、温泉足湯もあり、大人から子供まで一日中楽しめる複合アート施設 </p>
         </div>
       </article>
     </section>
@@ -56,7 +73,7 @@
   <script src="assets/js/script.js" defer></script>
   <footer>
   <div class="container">
-    <small>&copy; 2025 Kanagawa Travel. 非公式の学習用サイトです。</small>
+    <small>&copy;神奈川観光サイトbyCopilot</small>
   </div>
 </footer>
 

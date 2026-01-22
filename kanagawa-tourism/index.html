@@ -11,27 +11,36 @@
   </style>
 </head>
 <body>
-  <header>
-    <div class="container">
-      <h1>神奈川県観光案内サイト</h1>
-      <nav>
-        <ul>
-          <li><a href="about.html">神奈川県について</a></li>
-          <li><a href="spots.html">観光スポット一覧</a></li>
-          <li><a href="contact.html">お問い合わせ</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <header class="site-header">
+  <div class="container">
+    <h1><a href="index.html" class="site-logo">神奈川県観光案内サイト</a></h1>
+    <nav class="site-nav" id="site-nav">
+      <ul>
+        <li><a href="about.html">神奈川県について</a></li>
+        <li class="has-submenu">
+          <a href="spots.html">観光スポット一覧</a>
+          <ul class="submenu">
+            <li><a href="yokohama.html">横浜</a></li>
+            <li><a href="kamakura.html">鎌倉</a></li>
+            <li><a href="hakone.html">箱根</a></li>
+            <li><a href="shonan.html">湘南</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
 
   <main class="container">
     <!-- スライドショー -->
     <section class="slideshow">
       <div class="slides">
-        <img src="assets/images/20230329_184727.png" alt="横浜の夜景" class="slide active">
-        <img src="assets/images/20240813_122255.jpg" alt="鎌倉の寺院" class="slide">
-        <img src="assets/images/20240813_122313.jpg" alt="箱根の湖" class="slide">
-        <img src="assets/images/20240813_122322.jpg" alt="湘南の海岸" class="slide">
+        <img src="assets/images/iStock-475375242-2-1200x675.avif" alt="横浜の夜景" class="slide active">
+        <img src="assets/images/kanagawa-kamakura-shichirigahama-slumdunk.webp" alt="鎌倉の寺院" class="slide">
+        <img src="assets/images/6024-10.jpg" alt="箱根の湖" class="slide">
+        <img src="assets/images/20240813_122255.jpg" alt="湘南の海岸" class="slide">
       </div>
   <!-- 左右ボタン -->
   <button class="slide-btn prev">‹</button>
@@ -43,7 +52,7 @@
     <!-- ヒーローセクション -->
     <section class="hero">
       <h1>ようこそ、神奈川県へ</h1>
-      <p>横浜・鎌倉・箱根・湘南など、多彩な魅力をコンパクトにご紹介します。</p>
+      <p>横浜・鎌倉・箱根・湘南など、多彩な魅力をご紹介します。</p>
     </section>
 
     <!-- カード型セクション -->
@@ -60,7 +69,7 @@
       </div>
       <div class="card">
         <h2>お問い合わせ</h2>
-        <p>ご意見・ご感想はこちらから。学習用フォームのため返信はありません。</p>
+        <p>ご意見・ご感想はこちらから。</p>
         <a class="btn btn-secondary" href="contact.html">フォームへ</a>
       </div>
     </section>
@@ -68,7 +77,7 @@
 
   <footer>
     <div class="container">
-      <small>&copy; 2025 Kanagawa Travel. 非公式の学習用サイトです。</small>
+      <small>&copy; 神奈川観光サイトbyCopilot</small>
     </div>
   </footer>
   <script src="assets/css/script.js"></script>

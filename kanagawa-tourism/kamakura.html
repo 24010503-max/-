@@ -10,41 +10,60 @@
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body data-page="yokohama">
-    <header>
-    <div class="container">
-      <h1><a href="index.html">神奈川県観光案内サイト</a></h1>
-      <nav>
-        <ul>
-          <li><a href="about.html">神奈川県について</a></li>
-          <li><a href="spots.html">観光スポット一覧</a></li>
-          <li><a href="contact.html">お問い合わせ</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+    <header class="site-header">
+  <div class="container">
+    <h1><a href="index.html" class="site-logo">神奈川県観光案内サイト</a></h1>
+    <nav class="site-nav" id="site-nav">
+      <ul>
+        <li><a href="about.html">神奈川県について</a></li>
+        <li class="has-submenu">
+          <a href="spots.html">観光スポット一覧</a>
+          <ul class="submenu">
+            <li><a href="yokohama.html">横浜</a></li>
+            <li><a href="kamakura.html">鎌倉</a></li>
+            <li><a href="hakone.html">箱根</a></li>
+            <li><a href="shonan.html">湘南</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
   <main class="container">
     <h1>鎌倉</h1>
     <section class="spot-list">
       <article class="spot">
-        <div class="spot-media placeholder"><span>画像プレースホルダー</span></div>
+        <div class="spot-media">
+         <img src="assets/images/kamakura-daibutsu_dams_defb0c1e-5894-477a-af71-d1ccaaa0c58f.jpg" alt="鎌倉の大仏">
+        </div>
         <div class="spot-content">
-          <h2>みなとみらい</h2>
-          <p>近未来的な街並みと海辺の景観が魅力。ショッピングと夜景が人気です。</p>
+          <h2>鎌倉大仏</h2>
+          <p>鎌倉時代に造立が開始され、現在は露坐（屋根なし）で鎮座し、鎌倉の象徴として多くの人々を魅了しています。<br>
+            高さ約11.3m（台座含むと約13.35m）<br>
+            重さ約121トン</p>
         </div>
       </article>
       <article class="spot">
-        <div class="spot-media placeholder"><span>画像プレースホルダー</span></div>
+        <div class="spot-media"> 
+         <img src="assets/images/komatidouri.jpg" alt="小町通り">
+         </div>
         <div class="spot-content">
-          <h2>横浜中華街</h2>
-          <p>グルメと食べ歩きの王道スポット。彩り豊かな街並みもフォトジェニック。</p>
+          <h2>小町通り</h2>
+          <p>JR鎌倉駅東口から鶴岡八幡宮まで続く、約360mの賑やかな商店街で、鎌倉観光の中心的な通り<br>
+          2016年公開「シン・ゴジラ」で一瞬だけ映る箇所でもある</p>
         </div>
       </article>
       <article class="spot">
-        <div class="spot-media placeholder"><span>画像プレースホルダー</span></div>
-        <div class="spot-content">
-          <h2>赤レンガ倉庫</h2>
-          <p>歴史的建築を活用した商業施設。季節イベントも多数開催。</p>
+        <div class="spot-media"> 
+       <img src="assets/images/sititigahama.jpg" alt="由比ヶ浜">
+          </div>
+          <div class="spot-content">
+          <h2>由比ヶ浜</h2>
+          <p>オフシーズンはサーフィンなどのマリンスポーツが楽しめる場所<br>
+            歴史的にも源頼朝ゆかりの地、鎌倉時代の古戦場としても知られる景勝地<br>
+          「青春ブタ野郎シリーズ」の舞台の一つ</p>
         </div>
       </article>
     </section>
@@ -56,7 +75,7 @@
   <script src="assets/js/script.js" defer></script>
   <footer>
   <div class="container">
-    <small>&copy; 2025 Kanagawa Travel. 非公式の学習用サイトです。</small>
+    <small>&copy;神奈川観光サイトbyCopilot</small>
   </div>
 </footer>
 
